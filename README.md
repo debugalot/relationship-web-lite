@@ -167,6 +167,8 @@ If Relationship Web Lite saved you time, consider [buying me a coffee on Ko-fi](
 getting [Relationship Web](https://debugalot.itch.io/relationship-web), or checking out more Godot
 tools on [ExcaliBug](https://excalibug.com).
 
+**Get new add-ons first:** one email when there's a new Godot add-on, a big update or a sale. [Sign up on ExcaliBug](https://excalibug.com/subscribe/?from=readme).
+
 ## Credits
 
 - **Font:** Nunito, copyright 2014 The Nunito Project Authors, SIL Open Font License
